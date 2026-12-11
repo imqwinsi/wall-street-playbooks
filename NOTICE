@@ -1,0 +1,11 @@
+Wall Street Playbooks
+Adapted by @qwinsi0x from "Claude for Financial Services" (https://github.com/anthropics/financial-services),
+Copyright Anthropic, licensed under the Apache License, Version 2.0.
+
+Modifications: each SKILL.md was converted into a standalone prompt for any AI model —
+a role line, usage rules and a copy box were added; reference files were inlined as appendices
+(except chart/report/PowerPoint-XML tooling guides and the initiation report template);
+Claude-specific tool instructions were reworded or removed. MASTER-PROMPT.md is a new, condensed
+combination of six equity-research playbooks.
+
+This project is not affiliated with or endorsed by Anthropic.
